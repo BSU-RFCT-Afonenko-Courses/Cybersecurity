@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="description" xml:lang="ru">
+  <desc id="description">Студент проверяет сертификат преподавателя, подписывает работу вместе с номером контрольной и шифрует пакет. На сетевом диске хранится зашифрованный пакет. Преподаватель расшифровывает пакет, проверяет сертификат студента и подпись, сверяет подписанта и номер контрольной с ожидаемыми.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#596777"/>
+    </marker>
+  </defs>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#242d38">
+    <g fill="#f2f4f6" stroke="#c1c8cf" stroke-width="1.7">
+      <rect x="12" y="12" width="936" height="133" rx="10"/>
+      <rect x="12" y="173" width="936" height="51" rx="10"/>
+      <rect x="12" y="252" width="936" height="116" rx="10"/>
+    </g>
+    <g font-size="19" font-weight="700">
+      <text x="29" y="40">Студент</text>
+      <text x="29" y="206">Сетевой диск</text>
+      <text x="29" y="280">Преподаватель</text>
+    </g>
+    <g fill="none" stroke="#596777" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+      <path d="M 300 92 H 344"/>
+      <path d="M 616 92 H 660"/>
+      <path d="M 794 131 V 198 H 693"/>
+      <path d="M 480 215 V 237 H 133 V 290"/>
+      <path d="M 236 322 H 260"/>
+      <path d="M 466 322 H 490"/>
+      <path d="M 696 322 H 720"/>
+    </g>
+    <g fill="#ffffff" stroke="#596777" stroke-width="1.7">
+      <rect x="32" y="53" width="268" height="78" rx="8"/>
+      <rect x="344" y="53" width="272" height="78" rx="8"/>
+      <rect x="660" y="53" width="268" height="78" rx="8"/>
+      <rect x="267" y="182" width="426" height="33" rx="8"/>
+      <rect x="30" y="290" width="206" height="64" rx="8"/>
+      <rect x="260" y="290" width="206" height="64" rx="8"/>
+      <rect x="490" y="290" width="206" height="64" rx="8"/>
+      <rect x="720" y="290" width="206" height="64" rx="8"/>
+    </g>
+    <g font-size="16.5" text-anchor="middle">
+      <text x="166" y="76"><tspan x="166">Проверить сертификат</tspan><tspan x="166" dy="21">преподавателя и цепочку</tspan><tspan x="166" dy="21">до корня университета</tspan></text>
+      <text x="480" y="76"><tspan x="480">Подписать работу</tspan><tspan x="480" dy="21">и номер контрольной</tspan><tspan x="480" dy="21">закрытым ключом студента</tspan></text>
+      <text x="794" y="76"><tspan x="794">Зашифровать пакет</tspan><tspan x="794" dy="21">для преподавателя</tspan><tspan x="794" dy="21">его открытым ключом</tspan></text>
+      <text x="480" y="204">Зашифрованный пакет</text>
+      <text x="133" y="308"><tspan x="133">Расшифровать пакет</tspan><tspan x="133" dy="18">своим закрытым</tspan><tspan x="133" dy="18">ключом</tspan></text>
+      <text x="363" y="308"><tspan x="363">Проверить сертификат</tspan><tspan x="363" dy="18">студента по цепочке</tspan><tspan x="363" dy="18">до корня университета</tspan></text>
+      <text x="593" y="308"><tspan x="593">Проверить подпись</tspan><tspan x="593" dy="18">по полученным</tspan><tspan x="593" dy="18">работе и номеру</tspan></text>
+      <text x="823" y="308"><tspan x="823">Сверить студента</tspan><tspan x="823" dy="18">и номер контрольной</tspan><tspan x="823" dy="18">с ожидаемыми</tspan></text>
+    </g>
+  </g>
+</svg>

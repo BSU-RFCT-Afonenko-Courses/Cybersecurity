@@ -1,7 +1,7 @@
 {
   "schema": "quarto-reference-catalog",
   "generator": {
-    "quarto": "1.11.6"
+    "quarto": "1.12.2"
   },
   "targets": {
     "practice:def-slide-crypto-digest": {

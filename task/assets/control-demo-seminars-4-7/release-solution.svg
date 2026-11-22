@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" aria-labelledby="description" xml:lang="ru">
+  <desc id="description">Подпись связывает номер выпуска и хеши двух файлов. Компьютер проверяет подпись, номер выпуска и оба хеша. Успех разрешает последовательно открыть зашифрованный ключ своим закрытым ключом и архив полученным симметричным ключом.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#596777"/>
+    </marker>
+  </defs>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#242d38">
+    <g fill="#f2f4f6" stroke="#c1c8cf" stroke-width="1.7">
+      <rect x="12" y="12" width="262" height="380" rx="10"/>
+      <rect x="311" y="12" width="637" height="380" rx="10"/>
+    </g>
+    <g font-size="19" font-weight="700">
+      <text x="32" y="44">Загрузка с зеркала</text>
+      <text x="332" y="44">Компьютер лаборатории</text>
+    </g>
+    <g fill="#fff" stroke="#596777" stroke-width="1.6">
+      <rect x="32" y="64" width="222" height="86" rx="7"/>
+      <rect x="32" y="179" width="222" height="66" rx="7"/>
+      <rect x="335" y="64" width="354" height="86" rx="7"/>
+      <rect x="335" y="179" width="354" height="66" rx="7"/>
+      <rect x="335" y="305" width="274" height="68" rx="7"/>
+      <rect x="652" y="305" width="273" height="68" rx="7"/>
+    </g>
+    <rect x="751" y="112" width="174" height="86" rx="7" fill="#fff7f2" stroke="#9b6754" stroke-width="1.6"/>
+    <g fill="none" stroke="#596777" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M254 107H335"/>
+      <path d="M254 212H335"/>
+      <path d="M512 150V179"/>
+      <path d="M689 106H720V139H751"/>
+      <path d="M689 212H720V175H751"/>
+      <path d="M512 245V273H472V305"/>
+      <path d="M609 339H652"/>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="143" y="89"><tspan x="143">Подписанная запись</tspan><tspan x="143" dy="22">Номер выпуска</tspan><tspan x="143" dy="22">и хеши C и Z</tspan></text>
+      <text x="143" y="209"><tspan x="143">Скачанные файлы</tspan><tspan x="143" dy="21">C и Z</tspan></text>
+      <text x="512" y="88"><tspan x="512">Проверить подпись записи</tspan><tspan x="512" dy="22">открытым ключом отдела</tspan><tspan x="512" dy="22">и сверить номер выпуска</tspan></text>
+      <text x="512" y="207"><tspan x="512">Вычислить хеши C и Z</tspan><tspan x="512" dy="22">и сверить их с записью</tspan></text>
+      <text x="838" y="143"><tspan x="838">Отклонить</tspan><tspan x="838" dy="21">при ошибке любой</tspan><tspan x="838" dy="21">проверки</tspan></text>
+      <text x="472" y="326"><tspan x="472">Расшифровать Z закрытым</tspan><tspan x="472" dy="19">ключом компьютера</tspan><tspan x="472" dy="19">и получить k</tspan></text>
+      <text x="789" y="333"><tspan x="789">Расшифровать C ключом k</tspan><tspan x="789" dy="22">и получить архив</tspan></text>
+    </g>
+    <g font-size="14">
+      <text x="521" y="167">Запись подтверждена</text>
+      <text x="529" y="275">Оба хеша совпали</text>
+    </g>
+  </g>
+</svg>

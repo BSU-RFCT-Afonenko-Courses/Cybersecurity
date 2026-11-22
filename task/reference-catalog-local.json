@@ -1,7 +1,7 @@
 {
   "schema": "quarto-reference-catalog",
   "generator": {
-    "quarto": "1.11.6"
+    "quarto": "1.12.2"
   },
   "targets": {
     "tasks:exr-access-control-casbin": {
@@ -183,6 +183,76 @@
       "numberHtml": "<span>15.3</span>",
       "label": "Упражнение 15.3",
       "number": "15.3"
+    },
+    "tasks:exr-control-technical-access": {
+      "namespace": "tasks",
+      "id": "exr-control-technical-access",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "exr-control-technical-access",
+      "labelHtml": "Упражнение&nbsp;<span>16.2</span>",
+      "numberHtml": "<span>16.2</span>",
+      "label": "Упражнение 16.2",
+      "number": "16.2"
+    },
+    "tasks:exr-control-technical-login": {
+      "namespace": "tasks",
+      "id": "exr-control-technical-login",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "exr-control-technical-login",
+      "labelHtml": "Упражнение&nbsp;<span>16.1</span>",
+      "numberHtml": "<span>16.1</span>",
+      "label": "Упражнение 16.1",
+      "number": "16.1"
+    },
+    "tasks:exr-control-technical-passwords": {
+      "namespace": "tasks",
+      "id": "exr-control-technical-passwords",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "exr-control-technical-passwords",
+      "labelHtml": "Упражнение&nbsp;<span>16.3</span>",
+      "numberHtml": "<span>16.3</span>",
+      "label": "Упражнение 16.3",
+      "number": "16.3"
+    },
+    "tasks:exr-control-technical-randomness": {
+      "namespace": "tasks",
+      "id": "exr-control-technical-randomness",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "exr-control-technical-randomness",
+      "labelHtml": "Упражнение&nbsp;<span>16.6</span>",
+      "numberHtml": "<span>16.6</span>",
+      "label": "Упражнение 16.6",
+      "number": "16.6"
+    },
+    "tasks:exr-control-technical-recovery": {
+      "namespace": "tasks",
+      "id": "exr-control-technical-recovery",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "exr-control-technical-recovery",
+      "labelHtml": "Упражнение&nbsp;<span>16.7</span>",
+      "numberHtml": "<span>16.7</span>",
+      "label": "Упражнение 16.7",
+      "number": "16.7"
+    },
+    "tasks:exr-control-technical-release": {
+      "namespace": "tasks",
+      "id": "exr-control-technical-release",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "exr-control-technical-release",
+      "labelHtml": "Упражнение&nbsp;<span>16.4</span>",
+      "numberHtml": "<span>16.4</span>",
+      "label": "Упражнение 16.4",
+      "number": "16.4"
+    },
+    "tasks:exr-control-technical-submission": {
+      "namespace": "tasks",
+      "id": "exr-control-technical-submission",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "exr-control-technical-submission",
+      "labelHtml": "Упражнение&nbsp;<span>16.5</span>",
+      "numberHtml": "<span>16.5</span>",
+      "label": "Упражнение 16.5",
+      "number": "16.5"
     },
     "tasks:exr-crypto-caesar-coffee": {
       "namespace": "tasks",
@@ -754,6 +824,76 @@
       "label": "задача 5.4",
       "number": "5.4"
     },
+    "tasks:fig-demo-technical-access": {
+      "namespace": "tasks",
+      "id": "fig-demo-technical-access",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "fig-demo-technical-access",
+      "labelHtml": "Рисунок&nbsp;<span>16.1</span>",
+      "numberHtml": "<span>16.1</span>",
+      "label": "Рисунок 16.1",
+      "number": "16.1"
+    },
+    "tasks:fig-demo-technical-release-solution": {
+      "namespace": "tasks",
+      "id": "fig-demo-technical-release-solution",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "fig-demo-technical-release-solution",
+      "labelHtml": "Рисунок&nbsp;<span>16.3</span>",
+      "numberHtml": "<span>16.3</span>",
+      "label": "Рисунок 16.3",
+      "number": "16.3"
+    },
+    "tasks:fig-demo-technical-release-workspace": {
+      "namespace": "tasks",
+      "id": "fig-demo-technical-release-workspace",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "fig-demo-technical-release-workspace",
+      "labelHtml": "Рисунок&nbsp;<span>16.2</span>",
+      "numberHtml": "<span>16.2</span>",
+      "label": "Рисунок 16.2",
+      "number": "16.2"
+    },
+    "tasks:fig-demo-technical-storage-timeline": {
+      "namespace": "tasks",
+      "id": "fig-demo-technical-storage-timeline",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "fig-demo-technical-storage-timeline",
+      "labelHtml": "Рисунок&nbsp;<span>16.7</span>",
+      "numberHtml": "<span>16.7</span>",
+      "label": "Рисунок 16.7",
+      "number": "16.7"
+    },
+    "tasks:fig-demo-technical-submission-solution": {
+      "namespace": "tasks",
+      "id": "fig-demo-technical-submission-solution",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "fig-demo-technical-submission-solution",
+      "labelHtml": "Рисунок&nbsp;<span>16.5</span>",
+      "numberHtml": "<span>16.5</span>",
+      "label": "Рисунок 16.5",
+      "number": "16.5"
+    },
+    "tasks:fig-demo-technical-submission-workspace": {
+      "namespace": "tasks",
+      "id": "fig-demo-technical-submission-workspace",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "fig-demo-technical-submission-workspace",
+      "labelHtml": "Рисунок&nbsp;<span>16.4</span>",
+      "numberHtml": "<span>16.4</span>",
+      "label": "Рисунок 16.4",
+      "number": "16.4"
+    },
+    "tasks:fig-demo-technical-transitions": {
+      "namespace": "tasks",
+      "id": "fig-demo-technical-transitions",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "fig-demo-technical-transitions",
+      "labelHtml": "Рисунок&nbsp;<span>16.6</span>",
+      "numberHtml": "<span>16.6</span>",
+      "label": "Рисунок 16.6",
+      "number": "16.6"
+    },
     "tasks:fig-parity-storage": {
       "namespace": "tasks",
       "id": "fig-parity-storage",
@@ -1047,7 +1187,18 @@
       "numberHtml": "<span>15</span>",
       "label": "Глава 15",
       "number": "15",
-      "title": "Демонстрационный вариант контрольной работы"
+      "title": "Правовые основы"
+    },
+    "tasks:sec-control-demo-seminars-4-7": {
+      "namespace": "tasks",
+      "id": "sec-control-demo-seminars-4-7",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "sec-control-demo-seminars-4-7",
+      "labelHtml": "<span>Глава 16</span>",
+      "numberHtml": "<span>16</span>",
+      "label": "Глава 16",
+      "number": "16",
+      "title": "Технические меры"
     },
     "tasks:sec-tasks": {
       "namespace": "tasks",
@@ -1114,6 +1265,76 @@
       "label": "Глава 12",
       "number": "12",
       "title": "Семинар 3 – Применение нормативно-правовых актов"
+    },
+    "tasks:sol-control-technical-access": {
+      "namespace": "tasks",
+      "id": "sol-control-technical-access",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "sol-control-technical-access",
+      "labelHtml": "Solution&nbsp;<span>16.2</span>",
+      "numberHtml": "<span>16.2</span>",
+      "label": "Solution 16.2",
+      "number": "16.2"
+    },
+    "tasks:sol-control-technical-login": {
+      "namespace": "tasks",
+      "id": "sol-control-technical-login",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "sol-control-technical-login",
+      "labelHtml": "Solution&nbsp;<span>16.1</span>",
+      "numberHtml": "<span>16.1</span>",
+      "label": "Solution 16.1",
+      "number": "16.1"
+    },
+    "tasks:sol-control-technical-passwords": {
+      "namespace": "tasks",
+      "id": "sol-control-technical-passwords",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "sol-control-technical-passwords",
+      "labelHtml": "Solution&nbsp;<span>16.3</span>",
+      "numberHtml": "<span>16.3</span>",
+      "label": "Solution 16.3",
+      "number": "16.3"
+    },
+    "tasks:sol-control-technical-randomness": {
+      "namespace": "tasks",
+      "id": "sol-control-technical-randomness",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "sol-control-technical-randomness",
+      "labelHtml": "Solution&nbsp;<span>16.6</span>",
+      "numberHtml": "<span>16.6</span>",
+      "label": "Solution 16.6",
+      "number": "16.6"
+    },
+    "tasks:sol-control-technical-recovery": {
+      "namespace": "tasks",
+      "id": "sol-control-technical-recovery",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "sol-control-technical-recovery",
+      "labelHtml": "Solution&nbsp;<span>16.7</span>",
+      "numberHtml": "<span>16.7</span>",
+      "label": "Solution 16.7",
+      "number": "16.7"
+    },
+    "tasks:sol-control-technical-release": {
+      "namespace": "tasks",
+      "id": "sol-control-technical-release",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "sol-control-technical-release",
+      "labelHtml": "Solution&nbsp;<span>16.4</span>",
+      "numberHtml": "<span>16.4</span>",
+      "label": "Solution 16.4",
+      "number": "16.4"
+    },
+    "tasks:sol-control-technical-submission": {
+      "namespace": "tasks",
+      "id": "sol-control-technical-submission",
+      "page": "works/control-demo-seminars-4-7.html",
+      "fragment": "sol-control-technical-submission",
+      "labelHtml": "Solution&nbsp;<span>16.5</span>",
+      "numberHtml": "<span>16.5</span>",
+      "label": "Solution 16.5",
+      "number": "16.5"
     },
     "tasks:sol-data-trust-lamport-demo": {
       "namespace": "tasks",
