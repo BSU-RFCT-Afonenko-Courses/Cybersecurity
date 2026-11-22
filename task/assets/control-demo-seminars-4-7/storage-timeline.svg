@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="159" viewBox="0 0 960 159" role="img" aria-labelledby="description" xml:lang="ru">
+  <desc id="description">В 15:00 полная исходная копия с файлами A₀, B₀, C₀. В 16:00 изменены A и B до версий A₁, B₁ и сделана очередная копия. В 17:00 сохранена версия A₂ и сделана очередная копия. В 17:30 сохранена версия B₂. В 18:00 файл A удалён.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#596777"/>
+    </marker>
+  </defs>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+  <path d="M 12 72 H 947" fill="none" stroke="#596777" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <circle cx="103" cy="72" r="6" fill="#ffffff" stroke="#596777" stroke-width="2.3"/>
+  <text x="103" y="48" dominant-baseline="central" text-anchor="middle" font-size="20" font-weight="700" fill="#242d38"><tspan x="103" y="48">15:00</tspan></text>
+  <text x="103" y="98" dominant-baseline="central" text-anchor="middle" font-size="19" font-weight="400" fill="#242d38"><tspan x="103" y="98">A₀, B₀, C₀</tspan></text>
+  <g fill="#f2f4f6" stroke="#596777" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M 37 123 h 14 v 17 h -14 Z"/>
+    <path d="M 41 127 h 14 v 17 h -14 Z"/>
+    <path d="M 44 133 h 8 m -8 4 h 8"/>
+    </g><text x="61" y="133" dominant-baseline="central" text-anchor="start" font-size="16" font-weight="400" fill="#4d5a69"><tspan x="61" y="133">Полная копия</tspan></text>
+  <circle cx="350" cy="72" r="6" fill="#ffffff" stroke="#596777" stroke-width="2.3"/>
+  <text x="350" y="48" dominant-baseline="central" text-anchor="middle" font-size="20" font-weight="700" fill="#242d38"><tspan x="350" y="48">16:00</tspan></text>
+  <text x="350" y="98" dominant-baseline="central" text-anchor="middle" font-size="19" font-weight="400" fill="#242d38"><tspan x="350" y="98">A₁, B₁</tspan></text>
+  <g fill="#f2f4f6" stroke="#596777" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M 268 123 h 14 v 17 h -14 Z"/>
+    <path d="M 272 127 h 14 v 17 h -14 Z"/>
+    <path d="M 275 133 h 8 m -8 4 h 8"/>
+    </g><text x="292" y="133" dominant-baseline="central" text-anchor="start" font-size="16" font-weight="400" fill="#4d5a69"><tspan x="292" y="133">Очередная копия</tspan></text>
+  <circle cx="597" cy="72" r="6" fill="#ffffff" stroke="#596777" stroke-width="2.3"/>
+  <text x="597" y="48" dominant-baseline="central" text-anchor="middle" font-size="20" font-weight="700" fill="#242d38"><tspan x="597" y="48">17:00</tspan></text>
+  <text x="597" y="98" dominant-baseline="central" text-anchor="middle" font-size="19" font-weight="400" fill="#242d38"><tspan x="597" y="98">A₂</tspan></text>
+  <g fill="#f2f4f6" stroke="#596777" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M 515 123 h 14 v 17 h -14 Z"/>
+    <path d="M 519 127 h 14 v 17 h -14 Z"/>
+    <path d="M 522 133 h 8 m -8 4 h 8"/>
+    </g><text x="539" y="133" dominant-baseline="central" text-anchor="start" font-size="16" font-weight="400" fill="#4d5a69"><tspan x="539" y="133">Очередная копия</tspan></text>
+  <circle cx="721" cy="72" r="6" fill="#ffffff" stroke="#596777" stroke-width="2.3"/>
+  <text x="721" y="48" dominant-baseline="central" text-anchor="middle" font-size="20" font-weight="700" fill="#242d38"><tspan x="721" y="48">17:30</tspan></text>
+  <text x="721" y="98" dominant-baseline="central" text-anchor="middle" font-size="19" font-weight="400" fill="#242d38"><tspan x="721" y="98">B₂</tspan></text>
+  <circle cx="845" cy="72" r="6" fill="#ffffff" stroke="#596777" stroke-width="2.3"/>
+  <text x="845" y="48" dominant-baseline="central" text-anchor="middle" font-size="20" font-weight="700" fill="#242d38"><tspan x="845" y="48">18:00</tspan></text>
+  <text x="845" y="98" dominant-baseline="central" text-anchor="middle" font-size="19" font-weight="400" fill="#242d38"><tspan x="845" y="98">A удалён</tspan></text>
+  </g>
+</svg>

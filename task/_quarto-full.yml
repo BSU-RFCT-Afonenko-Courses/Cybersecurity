@@ -22,4 +22,7 @@ book:
     - works/03-standards-risk.qmd
     - works/04-access-control.qmd
     - works/backup.qmd
+  - part: Контрольные работы
+    chapters:
     - works/control-demo.qmd
+    - works/control-demo-seminars-4-7.qmd

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img" aria-labelledby="description" xml:lang="ru">
+  <desc id="description">Три колонки для действий студента, передачи данных через сетевой диск и проверок преподавателя.</desc>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <rect x="12" y="12" width="936" height="262" rx="8" fill="#ffffff" stroke="#596777" stroke-width="1.7"/>
+    <path d="M 358 12 V 274 M 602 12 V 274" fill="none" stroke="#c1c8cf" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <path d="M 12 61 H 948" fill="none" stroke="#c1c8cf" stroke-width="1.6" stroke-linecap="round"/>
+    <g dominant-baseline="central" text-anchor="middle" font-size="19" font-weight="650" fill="#242d38">
+      <text x="185" y="37">Студент</text>
+      <text x="480" y="37">Сетевой диск</text>
+      <text x="775" y="37">Преподаватель</text>
+    </g>
+  </g>
+</svg>

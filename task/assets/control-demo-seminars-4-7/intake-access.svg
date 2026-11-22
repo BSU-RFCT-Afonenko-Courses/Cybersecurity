@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" aria-labelledby="description" xml:lang="ru">
+  <desc id="description">Запрос чтения проходит проверку разрешения по роли или ACL, затем проверку уровня. Отказ любой проверки отклоняет запрос. Два успешных результата разрешают чтение.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#596777"/>
+    </marker>
+  </defs>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+  <path d="M 168 86 H 210" fill="none" stroke="#596777" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M 452 86 H 502" fill="none" stroke="#596777" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M 746 86 H 793" fill="none" stroke="#596777" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M 331 163 V 223 H 370" fill="none" stroke="#596777" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M 624 163 V 223 H 591" fill="none" stroke="#596777" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <rect x="16" y="57" width="152" height="58" rx="8" fill="#ffffff" stroke="#596777" stroke-width="1.7"/><text x="92.0" y="86.0" dominant-baseline="central" text-anchor="middle" font-size="19" font-weight="650" fill="#242d38"><tspan x="92.0" y="74">Запрос</tspan><tspan x="92.0" y="98">чтения</tspan></text>
+  <path d="M 210 86.0 L 331.0 8 L 452 86.0 L 331.0 164 Z" fill="#f2f4f6" stroke="#596777" stroke-width="1.7"/><text x="331.0" y="86.0" dominant-baseline="central" text-anchor="middle" font-size="17.5" font-weight="550" fill="#242d38"><tspan x="331.0" y="75">Есть разрешение</tspan><tspan x="331.0" y="97">по роли или ACL?</tspan></text>
+  <path d="M 502 86.0 L 624.0 8 L 746 86.0 L 624.0 164 Z" fill="#f2f4f6" stroke="#596777" stroke-width="1.7"/><text x="624.0" y="86.0" dominant-baseline="central" text-anchor="middle" font-size="17.5" font-weight="550" fill="#242d38"><tspan x="624.0" y="64">Уровень</tspan><tspan x="624.0" y="86">процесса не ниже</tspan><tspan x="624.0" y="108">уровня файла?</tspan></text>
+  <rect x="793" y="57" width="151" height="58" rx="8" fill="#f2f4f6" stroke="#596777" stroke-width="1.7"/><text x="868.5" y="86.0" dominant-baseline="central" text-anchor="middle" font-size="19" font-weight="650" fill="#242d38"><tspan x="868.5" y="86">Разрешить</tspan></text>
+  <rect x="370" y="194" width="221" height="58" rx="8" fill="#f2f4f6" stroke="#596777" stroke-width="1.7"/><text x="480.5" y="223.0" dominant-baseline="central" text-anchor="middle" font-size="19" font-weight="650" fill="#242d38"><tspan x="480.5" y="223">Отклонить</tspan></text>
+  <text x="477" y="67" dominant-baseline="central" text-anchor="middle" font-size="16" font-weight="400" fill="#4d5a69"><tspan x="477" y="67">Да</tspan></text>
+  <text x="771" y="67" dominant-baseline="central" text-anchor="middle" font-size="16" font-weight="400" fill="#4d5a69"><tspan x="771" y="67">Да</tspan></text>
+  <text x="310" y="184" dominant-baseline="central" text-anchor="middle" font-size="16" font-weight="400" fill="#4d5a69"><tspan x="310" y="184">Нет</tspan></text>
+  <text x="649" y="184" dominant-baseline="central" text-anchor="middle" font-size="16" font-weight="400" fill="#4d5a69"><tspan x="649" y="184">Нет</tspan></text>
+  </g>
+</svg>
